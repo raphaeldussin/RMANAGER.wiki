@@ -36,7 +36,9 @@ We're gonna set up a first upwelling simulation. At the end of the setup process
 In ipython, there is 3 commands to run : 
 
 `import libmanager as lm`
+
 `setup = lm.setup_simulation()`
+
 `setup()`
 
 you'll be asked a few questions. At creating the setup object, you will be
