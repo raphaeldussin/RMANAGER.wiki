@@ -25,7 +25,7 @@ if you don't see any errors, congrats you're done!
 # Usage, example from upwelling test case
 
 Let's walk through the usage of the RMANAGER using ROMS simple upwelling test case. First you need a copy
-of ROMS on your computer. RMANAGER is designed to work with [Rutgers ROMS](http://myroms.org) and its close relatives, such as [kate hedstrom's branch](https://github.com/kshedstrom/roms)
+of ROMS on your computer. RMANAGER is designed to work with [Rutgers ROMS](http://myroms.org) and its close relatives, such as [Kate Hedstrom's branch](https://github.com/kshedstrom/roms)
 
 
 
