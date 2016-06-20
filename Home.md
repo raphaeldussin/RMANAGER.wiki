@@ -29,6 +29,21 @@ of ROMS on your computer. RMANAGER does NOT provide a copy of ROMS and is design
 
 ## Setting up a simulation
 
+We're gonna set up a first upwelling simulation. At the end of the setup process, you should obtain something very similar from what is in the user/raphael directory.
+
+### running the setup_simulation
+
+In ipython, there is 3 commands to run : 
+
+`import libmanager as lm`
+`setup = lm.setup_simulation()`
+`setup()`
+
+you'll be asked a few questions. At creating the setup object, you will be
+asked to choose on which supercomputer you are running. RMANAGER is designed
+to be working on different systems. If you are running on your laptop/desktop
+or anything not listed, pick **workstation**
+
 
 
  
