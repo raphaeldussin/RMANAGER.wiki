@@ -97,6 +97,6 @@ Here we are going to run 2 jobs of 2 days (set lastjob=1 and jobduration='2d'). 
 
 Go to your $SCRATCH/tmpdir_UPWELLING-TESTINSTALL. When the runs finishes, outputs and restarts will be stored in their subdirectories. The tar.gz files contains the script, namelist and logs.
 
-If you want to continue for a third job, go back to RMANAGER/user/yourlogin and run : 
+If you want to continue for a third job, go back to RMANAGER/user/yourlogin, change the value of lastjob to 2 and run : 
 
 `./UPWELLING-TESTINSTALL_ctl.py 2`
