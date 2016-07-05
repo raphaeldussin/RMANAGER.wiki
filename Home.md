@@ -75,4 +75,12 @@ RMANAGER/user/yourlogin/UPWELLING-TESTINSTALL directory.
 
 3. Check you're pointing to the right namelist in the runs.archive
 
+The runs.archive is a file that is designed to keep track of information on input files used for your experiments, computer used,... The upwelling test case does not need data input files so you don't have to
+worry about it yet.
+
+### Almost ready to run
+
+1. Set NtileI and NtileJ in the runs.archive
+
+2. The UPWELLING-TESTINSTALL_ctl.py is the launching script. 
  
