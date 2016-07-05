@@ -52,8 +52,8 @@ be asked to use or not the naming assistant. We'll skip here and put **n** and p
 the name ourselves (let call it **UPWELLING-TESTINSTALL**). Last you'll be asked for the
 full path of the ROMS source code (for example /Users/raphael/MODELS/ROMS-Rutgers).
 
-This part will create a custom set of directories in your RMANAGER user space, scratch and
-write a build.bash script.
+This setup will create a custom set of directories in your RMANAGER user space, scratch and
+write a build.bash script for the current simulation.
 
 ### Compiling the code
 
@@ -62,6 +62,7 @@ RMANAGER/user/yourlogin/UPWELLING-TESTINSTALL/src directory.
 
 2. Go to RMANAGER/user/yourlogin/UPWELLING-TESTINSTALL and run the build.bash script.
 
+The src directory under your experiment name is the suitable place to put your ROMS headers,...
 netcdf path use nf-config. You may have to customize the build.bash script to fit your install.
 
 Your executable will be written in $SCRATCH/tmpdir_UPWELLING-TESTINSTALL
@@ -80,7 +81,15 @@ worry about it yet.
 
 ### Almost ready to run
 
-1. Set NtileI and NtileJ in the runs.archive
+1. Set NtileI and NtileJ in the runs.archive to 1 and 1 (serial) or other
 
-2. The UPWELLING-TESTINSTALL_ctl.py is the launching script. 
+The UPWELLING-TESTINSTALL_ctl.py is the launching script. You can provide information for the queuing system
+if needed, what are the input files you want to copy to the tmpdir (nam_files), how many jobs you want to run
+(with lastjob) and jobs duration ( jobduration )
+
+Here we are going to run 2 jobs of 2 days (set lastjob=1 and jobduration='2d'). We use C indexing, first job is job 0.
+
+2. Start the script : 
+ 
+`./UPWELLING-TESTINSTALL_ctl.py 0`
  
