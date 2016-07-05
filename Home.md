@@ -44,8 +44,35 @@ In ipython, there is 3 commands to run :
 you'll be asked a few questions. At creating the setup object, you will be
 asked to choose on which supercomputer you are running. RMANAGER is designed
 to be working on different systems. If you are running on your laptop/desktop
-or anything not listed, pick **workstation**
+or anything not listed, pick **workstation**. You can change this later.
 
+During the setup itself, you'll be ask for the domain name. Type **UPWELLING**
+for this example (or in the general case the domain you want to run). Next you'll
+be asked to use or not the naming assistant. We'll skip here and put **n** and pick
+the name ourselves (let call it **UPWELLING-TESTINSTALL**). Last you'll be asked for the
+full path of the ROMS source code (for example /Users/raphael/MODELS/ROMS-Rutgers).
 
+This part will create a custom set of directories in your RMANAGER user space, scratch and
+write a build.bash script.
+
+### Compiling the code
+
+1. Copy the upwelling.h from RMANAGER/user/template/UPWELLING-TESTCASE/src to your
+RMANAGER/user/yourlogin/UPWELLING-TESTINSTALL/src directory.
+
+2. Go to RMANAGER/user/yourlogin/UPWELLING-TESTINSTALL and run the build.bash script.
+
+netcdf path use nf-config. You may have to customize the build.bash script to fit your install.
+
+Your executable will be written in $SCRATCH/tmpdir_UPWELLING-TESTINSTALL
+
+### Preparing input files
+
+1. Copy the varinfo.dat from RMANAGER/user/template/UPWELLING-TESTCASE to your
+RMANAGER/user/yourlogin/UPWELLING-TESTINSTALL directory.
+
+2. Copy the ocean_upwelling.in from RMANAGER/user/template/ to RMANAGER/user/yourlogin/ocean_UPWELLING-TESTINSTALL.template
+
+3. Check you're pointing to the right namelist in the runs.archive
 
  
